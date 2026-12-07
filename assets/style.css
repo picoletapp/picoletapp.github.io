@@ -1,0 +1,64 @@
+/* Picolet site: the app's dark palette and type (docs/design/brand/brand-guidelines.md). */
+:root {
+  --ink: #0F0F11;
+  --surface: #18181B;
+  --border: #2E2E33;
+  --cream: #F6F3EE;
+  --stone: #D0CCC5;
+  --muted: #9D9891;
+  --mint: #6EE7B7;
+  --mint-light: #A7F3D0;
+  --forest: #173329;
+  --serif: "New York", ui-serif, "Iowan Old Style", "Noto Serif", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, Roboto, "Segoe UI", sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--ink); }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, var(--forest) 0, var(--ink) 420px) no-repeat, var(--ink);
+  color: var(--stone);
+  font: 17px/1.6 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--mint); text-underline-offset: 3px; }
+a:hover { color: var(--mint-light); }
+:focus-visible { outline: 2px solid var(--mint); outline-offset: 3px; border-radius: 4px; }
+
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+header.site { padding: 28px 0; }
+header.site a.brand { display: inline-flex; align-items: center; gap: 12px; color: var(--cream); text-decoration: none; font: 500 24px/1 var(--serif); }
+header.site img { width: 26px; height: auto; }
+
+main { padding: 24px 0 72px; }
+.eyebrow { color: var(--mint); font-weight: 700; font-size: 13px; letter-spacing: .2em; text-transform: uppercase; margin: 0 0 12px; }
+h1 { color: var(--cream); font: 500 clamp(36px, 7vw, 52px)/1.08 var(--serif); letter-spacing: -.02em; margin: 0 0 16px; }
+h2 { color: var(--cream); font: 500 26px/1.25 var(--serif); letter-spacing: -.01em; margin: 48px 0 12px; }
+h3 { color: var(--cream); font: 600 17px/1.4 var(--sans); margin: 28px 0 8px; }
+p, li { margin: 0 0 14px; }
+ul { padding-left: 22px; }
+strong { color: var(--cream); font-weight: 600; }
+.lede { font-size: 19px; color: var(--stone); }
+.meta { color: var(--muted); font-size: 15px; }
+
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 20px 22px; margin: 24px 0; }
+.card p:last-child, .card ul:last-child { margin-bottom: 0; }
+.facts { display: grid; gap: 0; margin: 24px 0; background: var(--surface); border: 1px solid var(--border); border-radius: 18px; overflow: hidden; }
+.facts div { display: flex; justify-content: space-between; gap: 16px; padding: 14px 20px; border-top: 1px solid #232327; }
+.facts div:first-child { border-top: 0; }
+.facts span:first-child { color: var(--cream); }
+.facts span:last-child { color: var(--mint-light); text-align: right; font-weight: 500; }
+
+table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+th { color: var(--cream); font-weight: 600; }
+
+.links { display: flex; flex-wrap: wrap; gap: 12px; margin: 32px 0 0; padding: 0; list-style: none; }
+.links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #222226; color: var(--cream); text-decoration: none; font-weight: 500; }
+.links a.primary { background: var(--mint); color: #0E0F12; }
+
+footer.site { border-top: 1px solid var(--border); padding: 28px 0 48px; color: var(--muted); font-size: 15px; }
+footer.site nav { display: flex; flex-wrap: wrap; gap: 20px; margin-bottom: 8px; }
+footer.site a { color: var(--stone); }
