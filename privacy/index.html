@@ -30,7 +30,7 @@
 
 
 <h1>Privacy policy</h1>
-<p class="meta">Last updated 7 December 2026</p>
+<p class="meta">Last updated 8 December 2026</p>
 <p class="lede">Picolet is a photo editor for carousels, collages, stories and posts. It's built so your photos stay on your phone. This page explains exactly what does leave it, and why.</p>
 
 <div class="card">
@@ -62,7 +62,7 @@
 <tbody>
 <tr><td>Your account: a user ID, your email address and name as given by Apple or Google (Apple can give a private relay address instead), which provider you used, and when you signed up and last signed in.</td><td>To sign you in and link your subscription to you.</td><td>Google Firebase Authentication</td></tr>
 <tr><td>Subscription status: your Picolet user ID, the products you bought, trial and renewal dates, and the store's purchase receipt.</td><td>To unlock Pro and restore it on another phone.</td><td>RevenueCat, and Apple or Google as the store</td></tr>
-<tr><td>Network details such as your IP address and device type, as part of any internet request.</td><td>Needed to deliver the services above, and to download template and sticker packs when they're offered.</td><td>The same services, and Cloudflare for pack downloads</td></tr>
+<tr><td>Network details such as your IP address and device type, as part of any internet request.</td><td>Needed to deliver the services above, to check which features are currently free (a small settings file read at launch, without your account), and to download template and sticker packs.</td><td>The same services, Google Firebase for the settings file, and Cloudflare for pack downloads</td></tr>
 </tbody>
 </table>
 <p>Payments are handled entirely by Apple or Google. Picolet never sees your card or bank details.</p>
@@ -71,7 +71,7 @@
 <h2>Service providers</h2>
 <p>These companies process data for us under their own privacy terms and only to provide their service:</p>
 <ul>
-<li><a href="https://firebase.google.com/support/privacy">Google Firebase</a> (sign-in)</li>
+<li><a href="https://firebase.google.com/support/privacy">Google Firebase</a> (sign-in, and the settings file that lists which features are free)</li>
 <li><a href="https://www.revenuecat.com/privacy">RevenueCat</a> (subscriptions)</li>
 <li><a href="https://www.apple.com/legal/privacy/">Apple</a> and <a href="https://policies.google.com/privacy">Google</a> (Sign in with Apple, Google Sign-In, App Store and Google Play billing)</li>
 <li><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> (downloads of template and sticker packs)</li>
@@ -97,7 +97,7 @@
 <p>Picolet isn't meant for children under 13 (or the minimum age in your country). We don't knowingly collect data from them. If you think a child has an account, email us and we'll delete it.</p>
 
 <h2>Security</h2>
-<p>Data in transit is encrypted with HTTPS. Sign-in uses Apple's and Google's own systems, so Picolet never handles your password.</p>
+<p>Data in transit is encrypted with HTTPS. Sign-in uses Apple's and Google's own systems, so Picolet never handles your password. Template and sticker packs are digitally signed, and the app checks every download before using it.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, we'll update the date at the top. If a change matters to how your data is used, we'll tell you in the app before it takes effect.</p>
